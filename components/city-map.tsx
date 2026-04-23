@@ -14,7 +14,7 @@ const CLEAN_LIGHT_TILE_ATTRIBUTION =
   '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';
 
 // Leaflet zoom levels are logarithmic, so a 1.09x scale change is roughly 9%.
-const ZOOM_SCALE_STEP = 1.09;
+const ZOOM_SCALE_STEP = 1.60;
 const ZOOM_STEP = Math.log2(ZOOM_SCALE_STEP);
 
 // Tweak these values if you want to experiment with how far the map opens.
